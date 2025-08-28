@@ -1,6 +1,79 @@
-# Getting Started with Create React App
+# Recipe Finder App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern Recipe Finder application built with React, TypeScript, and Tailwind CSS. This app allows users to search for recipes, view recipe details, and navigate through paginated results.
+
+## Features
+
+- 🔍 **Search Functionality**: Search recipes by name or category
+- 📱 **Responsive Design**: Works seamlessly on desktop and mobile devices
+- 🏷️ **Recipe Categories**: Organized recipes by cuisine type
+- 📖 **Detailed Recipe View**: Complete ingredients list and step-by-step instructions
+- 📄 **Pagination**: Navigate through multiple pages of recipes
+- ⚡ **Fast Loading**: Optimized performance with loading states
+- 🛡️ **Error Handling**: Graceful error handling with retry options
+
+## Tech Stack
+
+- **Frontend**: React 18 with TypeScript
+- **Styling**: Tailwind CSS
+- **Routing**: React Router DOM
+- **Mock API**: JSON Server
+- **Build Tool**: Create React App
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (version 14 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+2. **Start the development servers**:
+   ```bash
+   npm run dev
+   ```
+   This will start both the React development server (port 3000) and JSON server (port 3001) concurrently.
+
+3. **Open your browser**:
+   - React App: http://localhost:3000
+   - JSON Server API: http://localhost:3001
+
+## Troubleshooting
+
+### Common Issues
+
+**1. "Failed to fetch" or "ERR_CONNECTION_REFUSED" errors**
+- **Problem**: The JSON server (port 3001) is not running
+- **Solution**: 
+  ```bash
+  # Start the JSON server
+  npm run server
+  ```
+  Or use the combined command:
+  ```bash
+  npm run dev
+  ```
+
+**2. Port already in use**
+- **Problem**: Ports 3000 or 3001 are being used by other applications
+- **Solution**: 
+  - Stop other applications using these ports
+  - Or change the port in package.json scripts
+
+**3. Styling not loading**
+- **Problem**: Tailwind CSS not compiling
+- **Solution**: Make sure you're using Tailwind CSS v3.x (not v4+)
+
+### Verification Steps
+1. Check JSON server: Visit http://localhost:3001/recipes
+2. Check React app: Visit http://localhost:3000
+3. Both should be accessible for the app to work properly
 
 ## Available Scripts
 

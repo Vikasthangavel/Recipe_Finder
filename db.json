@@ -1,0 +1,169 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Classic Spaghetti Carbonara",
+      "image": "https://www.cookingclassy.com/wp-content/uploads/2020/10/spaghetti-carbonara-01.jpg",
+      "category": "Italian",
+      "cookTime": "20 minutes",
+      "servings": 4,
+      "ingredients": [
+        "400g spaghetti",
+        "200g pancetta or guanciale",
+        "4 large eggs",
+        "100g Pecorino Romano cheese",
+        "2 cloves garlic",
+        "Black pepper",
+        "Salt"
+      ],
+      "instructions": [
+        "Bring a large pot of salted water to boil and cook spaghetti according to package directions.",
+        "While pasta cooks, cut pancetta into small cubes and cook in a large skillet until crispy.",
+        "In a bowl, whisk together eggs, grated cheese, and plenty of black pepper.",
+        "Drain pasta, reserving 1 cup of pasta water.",
+        "Add hot pasta to the skillet with pancetta.",
+        "Remove from heat and quickly stir in egg mixture, adding pasta water as needed to create a creamy sauce.",
+        "Serve immediately with extra cheese and pepper."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Chicken Tikka Masala",
+      "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400",
+      "category": "Indian",
+      "cookTime": "45 minutes",
+      "servings": 6,
+      "ingredients": [
+        "1 kg chicken breast, cubed",
+        "1 cup yogurt",
+        "2 tbsp tikka masala spice blend",
+        "1 onion, diced",
+        "3 cloves garlic, minced",
+        "1 inch ginger, grated",
+        "1 can crushed tomatoes",
+        "1 cup heavy cream",
+        "Fresh cilantro"
+      ],
+      "instructions": [
+        "Marinate chicken in yogurt and half the spice blend for 30 minutes.",
+        "Cook marinated chicken in a hot skillet until browned and cooked through.",
+        "In the same pan, sauté onion, garlic, and ginger until fragrant.",
+        "Add remaining spices and cook for 1 minute.",
+        "Add crushed tomatoes and simmer for 10 minutes.",
+        "Stir in cream and cooked chicken.",
+        "Simmer for 5 more minutes and garnish with cilantro."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Caesar Salad",
+      "image": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=400",
+      "category": "Salad",
+      "cookTime": "15 minutes",
+      "servings": 4,
+      "ingredients": [
+        "2 heads romaine lettuce",
+        "1/2 cup mayonnaise",
+        "2 tbsp lemon juice",
+        "2 cloves garlic, minced",
+        "1 tsp Worcestershire sauce",
+        "1/2 cup Parmesan cheese",
+        "1 cup croutons",
+        "2 anchovy fillets (optional)"
+      ],
+      "instructions": [
+        "Wash and chop romaine lettuce into bite-sized pieces.",
+        "In a small bowl, whisk together mayonnaise, lemon juice, garlic, Worcestershire sauce, and anchovies.",
+        "Place lettuce in a large bowl.",
+        "Add dressing and toss to coat evenly.",
+        "Top with Parmesan cheese and croutons.",
+        "Serve immediately."
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Beef Tacos",
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=400",
+      "category": "Mexican",
+      "cookTime": "25 minutes",
+      "servings": 4,
+      "ingredients": [
+        "500g ground beef",
+        "1 onion, diced",
+        "2 cloves garlic, minced",
+        "1 tbsp chili powder",
+        "1 tsp cumin",
+        "8 taco shells",
+        "1 cup shredded lettuce",
+        "1 cup diced tomatoes",
+        "1 cup shredded cheese",
+        "Sour cream"
+      ],
+      "instructions": [
+        "Cook ground beef in a large skillet over medium-high heat until browned.",
+        "Add onion and garlic, cook until softened.",
+        "Add chili powder and cumin, cook for 1 minute.",
+        "Warm taco shells according to package directions.",
+        "Fill shells with beef mixture.",
+        "Top with lettuce, tomatoes, cheese, and sour cream."
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Chocolate Chip Cookies",
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400",
+      "category": "Dessert",
+      "cookTime": "25 minutes",
+      "servings": 24,
+      "ingredients": [
+        "2 1/4 cups all-purpose flour",
+        "1 tsp baking soda",
+        "1 tsp salt",
+        "1 cup butter, softened",
+        "3/4 cup granulated sugar",
+        "3/4 cup brown sugar",
+        "2 large eggs",
+        "2 tsp vanilla extract",
+        "2 cups chocolate chips"
+      ],
+      "instructions": [
+        "Preheat oven to 375°F (190°C).",
+        "In a bowl, whisk together flour, baking soda, and salt.",
+        "In a large bowl, cream butter and both sugars until light and fluffy.",
+        "Beat in eggs and vanilla.",
+        "Gradually mix in flour mixture.",
+        "Stir in chocolate chips.",
+        "Drop rounded tablespoons of dough onto ungreased baking sheets.",
+        "Bake for 9-11 minutes until golden brown.",
+        "Cool on baking sheet for 2 minutes before transferring to wire rack."
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Greek Salad",
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400",
+      "category": "Salad",
+      "cookTime": "10 minutes",
+      "servings": 4,
+      "ingredients": [
+        "3 large tomatoes, cut into wedges",
+        "1 cucumber, sliced",
+        "1 red onion, thinly sliced",
+        "1 green bell pepper, sliced",
+        "200g feta cheese, cubed",
+        "1/2 cup Kalamata olives",
+        "1/4 cup olive oil",
+        "2 tbsp red wine vinegar",
+        "1 tsp oregano",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "In a large bowl, combine tomatoes, cucumber, onion, and bell pepper.",
+        "Add feta cheese and olives.",
+        "In a small bowl, whisk together olive oil, vinegar, oregano, salt, and pepper.",
+        "Pour dressing over salad and toss gently.",
+        "Let stand for 10 minutes before serving to allow flavors to meld."
+      ]
+    }
+  ]
+}
